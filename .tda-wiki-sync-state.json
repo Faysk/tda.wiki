@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repository": "Faysk/tda",
   "pages": {
-    "Home.md": "4a290d9fbdcea175cbac789fee12a1d9d8bced5c6bfe28d840baefe763bda8ec",
+    "Home.md": "d9696e2a223880177cfbcd39feffd74f921a00ce471aefa0fcc7f0b2901996fc",
     "_Sidebar.md": "b83b1bf59a171a8935adeaebad327f2d85bdbdf9a6bbee459745ced9fa05b158",
     "_Footer.md": "8ad75ed9875d226fb22cba4473bc9b05ff0aaedb04107f0e685bde776fc89f56",
     "Comece-aqui.md": "efdffe04170d24947a5f7b3bc41c59b15c17605fdde06b3ce4e8dbb5fbd9e7d1",
@@ -42,5 +42,5 @@
     "Perfis-de-personagens-e-NPCs.md": "77fce86df7eee347b5887580cf9ee4bdadc542ad0899a1c5a3fafba6118c5a37",
     "Sessao-ao-vivo-e-Discord.md": "1d289f58e8afbaea17e9af4590087aa2c5ac96512fb786de26a96ed3b2f2d5ee"
   },
-  "sourceSha": "323a31ecc5bf8a1da8f51015b0a0e988b2ccbf12"
+  "sourceSha": "0f09cb077f71dca6b4fb6d75cc813a6a1529bd14"
 }
